@@ -3,7 +3,7 @@ Creates an offline backup of the audio files used by [Pzizz](https://pzizz.com/)
 
 # Installation
 ```
-cargo install --git https://git.graukolos.tech/Graukolos/pzizz-backup
+cargo install --git https://codeberg.org/graukolos/pzizz-backup
 ```
 
 # Usage
