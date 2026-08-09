@@ -2,6 +2,12 @@
 name = "pzizz-backup"
 version = "0.1.0"
 edition = "2024"
+description = "Command line tool that creates an offline backup of the audio files used by Pzizz"
+repository = "https://github.com/Graukolos/pzizz-backup"
+license = "MIT"
+readme = "README.md"
+keywords = ["pzizz", "backup", "audio", "download", "cli"]
+categories = ["command-line-utilities", "multimedia::audio"]
 
 [dependencies]
 anyhow = "1.0.100"
